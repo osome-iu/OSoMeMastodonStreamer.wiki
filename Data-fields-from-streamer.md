@@ -3,6 +3,7 @@ With mastodonpy [here](https://mastodonpy.readthedocs.io/en/stable/10_streaming.
 * [uri](https://docs.joinmastodon.org/entities/Status/#uri): URI of the status used for federation
 * [created_at](https://docs.joinmastodon.org/entities/Status/#created_at): The date when this status was created
 * [account](https://docs.joinmastodon.org/entities/Status/#account): The account that authored this status.
+* [account_id](https://docs.joinmastodon.org/entities/Status/#account): The account id that authored this status.
 * [content](https://docs.joinmastodon.org/entities/Status/#content): HTML-encoded status content.
 * [visibility](https://docs.joinmastodon.org/entities/Status/#visibility): Toot visibility ('public', 'unlisted', 'private', or 'direct')
 * [sensitive](https://docs.joinmastodon.org/entities/Status/#sensitive): Is this status marked as sensitive content?
