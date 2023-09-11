@@ -1,0 +1,33 @@
+With mastodonpy [here](https://mastodonpy.readthedocs.io/en/stable/10_streaming.html#stream-endpoints) streaming, you can collect data with the fields below (Here is the link to the full documentation [here](https://docs.joinmastodon.org/entities/Status/)).
+* [id](https://docs.joinmastodon.org/entities/Status/#id): ID of the status in the database.
+* [uri](https://docs.joinmastodon.org/entities/Status/#uri): URI of the status used for federation
+* [created_at](https://docs.joinmastodon.org/entities/Status/#created_at): The date when this status was created
+* [account](https://docs.joinmastodon.org/entities/Status/#account): The account that authored this status.
+* [content](https://docs.joinmastodon.org/entities/Status/#content): HTML-encoded status content.
+* [visibility](https://docs.joinmastodon.org/entities/Status/#visibility): Toot visibility ('public', 'unlisted', 'private', or 'direct')
+* [sensitive](https://docs.joinmastodon.org/entities/Status/#sensitive): Is this status marked as sensitive content?
+* [spoiler_text](https://docs.joinmastodon.org/entities/Status/#spoiler_text): Subject or summary line, below which status content is collapsed until expanded.
+* [media_attachments](https://docs.joinmastodon.org/entities/Status/#media_attachments): Media that is attached to this status.
+* [mentions](https://docs.joinmastodon.org/entities/Status/#mentions): Mentions of users within the status content.
+* [tags](https://docs.joinmastodon.org/entities/Status/#tags): Hashtags used within the status content.
+* [emojis](https://docs.joinmastodon.org/entities/Status/#emojis): Custom emoji to be used when rendering status content.
+* [url](https://docs.joinmastodon.org/entities/Status/#url): A link to the status’s HTML representation.
+* [in_reply_to_id](https://docs.joinmastodon.org/entities/Status/#in_reply_to_id): ID of the status being replied to.
+* [in_reply_to_account_id](https://docs.joinmastodon.org/entities/Status/#in_reply_to_account_id): ID of the account that authored the status being replied to.
+* [reblog](https://docs.joinmastodon.org/entities/Status/#reblog): The status being reblogged.
+* [poll](https://docs.joinmastodon.org/entities/Status/#poll): The poll attached to the status.
+* [card](https://docs.joinmastodon.org/entities/Status/#card): Preview card for links included within status content.
+* [language](https://docs.joinmastodon.org/entities/Status/#language): Primary language of this status.
+* [edited_at](https://docs.joinmastodon.org/entities/Status/#edited_at): Timestamp of when the status was last edited.
+
+These fields are currently NOT accessible via mastodonpy package (as of 09/05/2023) or they might require a token via an authorized user.
+* [application OPTIONAL](https://docs.joinmastodon.org/entities/Status/#application): The application used to post this status.
+* [favourites_count](https://docs.joinmastodon.org/entities/Status/#favorites_count): How many favourites this status has received.
+* [reblogs_count](https://docs.joinmastodon.org/entities/Status/#reblogs_count): How many reblogs this status has received.
+* [replies_count](https://docs.joinmastodon.org/entities/Status/#replies_count): How many replies this status has received.
+* [favourited OPTIONAL](https://docs.joinmastodon.org/entities/Status/#favourited): If the current token has an authorized user: Have you favourited this status?
+* [reblogged OPTIONAL](https://docs.joinmastodon.org/entities/Status/#reblogged): If the current token has an authorized user: Have you boosted this status?
+* [muted OPTIONAL](https://docs.joinmastodon.org/entities/Status/#muted): If the current token has an authorized user: Have you muted notifications for this status’s conversation?
+* [bookmarked OPTIONAL](https://docs.joinmastodon.org/entities/Status/#bookmarked): The number of replies to this status.
+* [pinned OPTIONAL](https://docs.joinmastodon.org/entities/Status/#pinned): If the current token has an authorized user: Have you pinned this status? Only appears if the status is pinnable.
+* [filtered OPTIONAL](https://docs.joinmastodon.org/entities/Status/#filtered): A poll dict if a poll is attached to this status
