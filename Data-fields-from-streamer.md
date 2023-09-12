@@ -1,3 +1,4 @@
+## Data Fields
 With mastodonpy [here](https://mastodonpy.readthedocs.io/en/stable/10_streaming.html#stream-endpoints) streaming, you can collect data with the fields below (Here is the link to the full documentation [here](https://docs.joinmastodon.org/entities/Status/)).
 * [id](https://docs.joinmastodon.org/entities/Status/#id): ID of the status in the database.
 * [uri](https://docs.joinmastodon.org/entities/Status/#uri): URI of the status used for federation
@@ -32,3 +33,8 @@ These fields are currently NOT accessible via mastodonpy package (as of 09/05/20
 * [bookmarked OPTIONAL](https://docs.joinmastodon.org/entities/Status/#bookmarked): The number of replies to this status.
 * [pinned OPTIONAL](https://docs.joinmastodon.org/entities/Status/#pinned): If the current token has an authorized user: Have you pinned this status? Only appears if the status is pinnable.
 * [filtered OPTIONAL](https://docs.joinmastodon.org/entities/Status/#filtered): A poll dict if a poll is attached to this status
+
+## Data files and structure
+Currently, the streamer saves Mastodon data in a `.json` file. See this [link](https://docs.joinmastodon.org/entities/Status/#example) for example JSON of the response.
+* Note that some of the data fields (account, media_attachments, mentions, tags, emojis, card) have a variable-nested JSON data structure (i.e., the structure is not consistent across entries). For example, a post could have 0...N tags. Thus if you trying to process into `.csv` or delimitated text file (for data analysis) you need to create a function that processes the JSON files dynamically by determining the unique set of keys across all entries and using that to create the CSV header (e.g., tags_1, tags_2 ...).
+
