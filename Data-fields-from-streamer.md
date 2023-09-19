@@ -39,7 +39,7 @@ Currently, the streamer saves Mastodon data in a `.json` file. See this [link](h
 * Note that some of the data fields (`account`, `media_attachments`, `mentions`, `tags`, `emojis`, `card`)(along with their subfields) have a variable-nested JSON data structure (i.e., the structure is not consistent across entries). For example, a post could have `0...N` tags. Thus if you trying to process into `.csv` or delimitated text file (for data analysis) you need to create a function that processes the JSON files dynamically by determining the unique set of keys across all entries and using that to create the CSV header (e.g., `tags_1`, `tags_2`, ... `tags_N`).
 
 ## How to connect to the streamer.
-Used Mastodonpy package to connect to the instance. [here](https://mastodonpy.readthedocs.io/en/stable/index.html). For the streaming, used the StreamListener which is used to call the onUpdate method. It will grab the `A new status has appeared. status is the parsed status dict describing the status`.
+Used Mastodonpy package to connect to the instance[here](https://mastodonpy.readthedocs.io/en/stable/index.html). For the streaming, we called the  StreamListener, onUpdate method to grab the `A new status has appeared. status is the parsed status dict describing the status`.
 * To connect the instance, install the `pip3 install Mastodon.py`
 * Import the package `from mastodon import Mastodon, StreamListener `
 * Here is the reference link to implementation. [code](https://github.com/osome-iu/OSoMeMastodonStreamer/blob/main/mastodon_streamer/streamer.py)
