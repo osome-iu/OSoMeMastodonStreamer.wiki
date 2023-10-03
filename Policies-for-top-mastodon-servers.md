@@ -4,6 +4,7 @@ Here are the top mastodon servers currently used.
 | Instance_Ext_Link | Users | Statuses | Connections |
 | --- | --- | --- | --- |
 | [mastodon.social ](https://instances.social/mastodon.social) | 1603785 | 68831331 | 62898 |
+| https://instances.social/pawoo.net | 922518 | 70800814 | 37178 |
 | https://instances.social/baraag.net | 293222 | 9926580 | 26736 |
 | https://instances.social/mstdn.social | 213222 | 13207478 | 56096 |
 | https://instances.social/mastodon.online | 189611 | 6455795 | 39658 |
