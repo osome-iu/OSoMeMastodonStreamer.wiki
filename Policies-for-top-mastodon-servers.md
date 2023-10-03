@@ -1,5 +1,5 @@
 ## top mastodon servers
-Here are the top mastodon servers currently used.
+Here are the top Mastodon servers [currently used](https://instances.social/list/advanced#lang=&allowed=&prohibited=&min-users=&max-users=); use this link to re-create table with real-time numbers and add filters (e.g., languages, prohibited content, min/max users).
 
 | Instance_Ext_Link | Users | Statuses | Connections |
 | --- | --- | --- | --- |
