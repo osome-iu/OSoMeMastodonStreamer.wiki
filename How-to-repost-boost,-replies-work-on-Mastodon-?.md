@@ -4,8 +4,10 @@
 <li>Mastodon post has a boost(reshare/retweet/reblog) to share the post of someone else. Once the post boosted, it will appear on the 
 person's home timeline it doesn't have an different url. (Both the actual url and the reshared urls are same) </li>
 <li> After edit the post by the initial user, then if we have boosted the post already, then we get a notification of the original user has edited the post. (see below)
+
 Nick edited the post.
 ![Screenshot 2024-07-24 at 2 02 49 PM](https://github.com/user-attachments/assets/82107a0f-a011-4377-ab0b-529a16124334)
+
 Pasan got notification 
 ![Screenshot 2024-07-24 at 2 39 18 PM (1)](https://github.com/user-attachments/assets/fea08fd1-ffb4-48e7-87b9-d40806662f2b)
 <li>If there is not boost(reshare/retweet/reblog) a post, then the user will not get any notification, either if he is already followed the initial user. 
