@@ -20,6 +20,7 @@ This ensures that you are aware of any changes made to the content you have shar
 <li>For replies, you will not receive any notifications about edits, regardless of whether you have boosted (reshared/retweeted/reblogged) the post. </li>
 
 <p>
+<br/>
 <b>Ben's thought's about this. </b>
 
 The reason for trying to understand this is to understand how the information is diffused.  It's diffused more if people are alerted to the updates and less if the update is the only thing anyone ever sees.  This will inform us if it's more like a "retweet" or an original tweet, which will tell us how we need to categorize the updates when it comes to filtering the data.  If we're scrapping all the retweets, we won't bother with the updates if they're more like a retweet.  If they're more like an entirely separate post, then we might want to keep them in that category. 
