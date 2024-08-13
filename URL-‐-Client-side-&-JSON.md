@@ -19,9 +19,11 @@ A full URL looks something like this:
 
 Things could differ on the Client side (mastodon.social) compare to when retrieved as JSON from the API. 
 
+### Hyperlink
+
 While `www.example.com` and `example.com` don't get recognize as / get transformed into [hyperlinks](https://example.com), URLs with protocol (`https://www.example.com`) do get picked up and made clickable as links on the client side. On the client side, it shows as a clickable link without protocol ([`example.com`](https://www.example.com)). And it gets transformed into a HTML object in the JSON when hitting API endpoints (`"content": "<p><a href=\"https://www.example.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">example.com</span><span class=\"invisible\"></span></a></p>"`).
 
-
+### Embedding
 
 Both Full length URL([`https://www.example.com/long/folder/path/to/article`](https://www.example.com/long/folder/path/to/article)) and Shortened URL([`https://tinyurl.com/4j5y6usn`](https://tinyurl.com/4j5y6usn)) display the source embeddings at the Client side, however, shortened URL doesn't get expanded to Full URL in JSON.
 
@@ -31,6 +33,7 @@ Both Full length URL([`https://www.example.com/long/folder/path/to/article`](htt
 > "content": "<p><a href=\"https://shorturl.at/eDG0o\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">shorturl.at/eDG0o</span><span class=\"invisible\"></span></a></p>"
 > ```
 
+### Long URLs
 
 Long URLs `https://www.example.com/long/folder/path/to/article` get trimmed on the client side into `example.com/long/folder/path/t...` and appear as HTML using `invisible` class to hide away the parts not shown on the client side:
 > ```
