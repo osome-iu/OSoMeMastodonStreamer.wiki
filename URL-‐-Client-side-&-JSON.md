@@ -32,9 +32,9 @@ Both full length URLs ([`https://www.example.com/long/folder/path/to/article`](h
 > <img src="https://github.com/user-attachments/assets/b081aaf8-37b8-4b8e-9e71-bd958b853f58" width="300"/><img src="https://github.com/user-attachments/assets/1e05b404-1dc1-4f6b-a890-8d35293bdcf3" width="300"/>
 
 
-### Shortened URLs
+### Short URLs
 
-As shown above, shortened URLs appear as is on the client side, and the same thing happens in JSON. This differs from what X/twitter did in the [`extended`](https://developer.x.com/en/docs/twitter-api/v1/data-dictionary/object-model/extended-entities#tweet-photos) entities, which expands shortened URLs to full URLs. This makes it more complex when trying to match for domains.
+As shown above, short URLs appear as is on the client side, and the same thing happens in JSON.
 > ```
 > "content": "<p><a href=\"https://shorturl.at/eDG0o\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">shorturl.at/eDG0o</span><span class=\"invisible\"></span></a></p>"
 > ```
