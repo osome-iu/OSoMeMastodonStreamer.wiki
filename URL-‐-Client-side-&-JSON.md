@@ -17,15 +17,15 @@ A full URL looks something like this:
 
 ## How does it behave when posting on Mastodon?
 
-Things could differ on the Client side (mastodon.social) compare to when retrieved as JSON from the API. 
+Things could differ on the client side (mastodon.social) compared to when retrieved as JSON from the API. 
 
 ### Hyperlink
 
-While `www.example.com` and `example.com` don't get recognize as / get transformed into [hyperlinks](https://example.com), URLs with protocol (`https://www.example.com`) do get picked up and made clickable as links on the client side. On the client side, it shows as a clickable link without protocol ([`example.com`](https://www.example.com)). And it gets transformed into a HTML object in the JSON when hitting API endpoints (`"content": "<p><a href=\"https://www.example.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">example.com</span><span class=\"invisible\"></span></a></p>"`).
+While `www.example.com` and `example.com` don't get recognized as / get transformed into [hyperlinks](https://example.com), URLs with protocol (`https://www.example.com`) do get picked up and made clickable as links on the client side. On the client side, it shows as a clickable link without protocol ([`example.com`](https://www.example.com)). It gets transformed into an HTML object in the JSON when hitting API endpoints (`"content": "<p><a href=\"https://www.example.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">example.com</span><span class=\"invisible\"></span></a></p>"`).
 
 ### Embedding
 
-Both Full length URL([`https://www.example.com/long/folder/path/to/article`](https://www.example.com/long/folder/path/to/article)) and Shortened URL([`https://tinyurl.com/4j5y6usn`](https://tinyurl.com/4j5y6usn)) display the source embeddings at the Client side.
+Both full length URLs ([`https://www.example.com/long/folder/path/to/article`](https://www.example.com/long/folder/path/to/article)) and Shortened URLs ([`https://tinyurl.com/4j5y6usn`](https://tinyurl.com/4j5y6usn)) display the source embeddings on the Client side.
 
 > *different urls were used to showcase embeddings
 > 
@@ -34,7 +34,7 @@ Both Full length URL([`https://www.example.com/long/folder/path/to/article`](htt
 
 ### Shortened URLs
 
-As shown above, Shortened URLs appears as is on the Client side, and the same thing happens in JSON. This differs from what X/twitter did in the [`extended`](https://developer.x.com/en/docs/twitter-api/v1/data-dictionary/object-model/extended-entities#tweet-photos) entities, which expands Shortened URLs to Full URLs. This makes it more complex when trying to match for domains.
+As shown above, shortened URLs appear as is on the client side, and the same thing happens in JSON. This differs from what X/twitter did in the [`extended`](https://developer.x.com/en/docs/twitter-api/v1/data-dictionary/object-model/extended-entities#tweet-photos) entities, which expands shortened URLs to full URLs. This makes it more complex when trying to match for domains.
 > ```
 > "content": "<p><a href=\"https://shorturl.at/eDG0o\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">shorturl.at/eDG0o</span><span class=\"invisible\"></span></a></p>"
 > ```
