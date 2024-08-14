@@ -27,12 +27,14 @@ While `www.example.com` and `example.com` don't get recognize as / get transform
 
 Both Full length URL([`https://www.example.com/long/folder/path/to/article`](https://www.example.com/long/folder/path/to/article)) and Shortened URL([`https://tinyurl.com/4j5y6usn`](https://tinyurl.com/4j5y6usn)) display the source embeddings at the Client side.
 
+> *different urls were used to showcase embeddings
+> 
 > <img src="https://github.com/user-attachments/assets/b081aaf8-37b8-4b8e-9e71-bd958b853f58" width="300"/><img src="https://github.com/user-attachments/assets/1e05b404-1dc1-4f6b-a890-8d35293bdcf3" width="300"/>
 
 
 ### Shortened URLs
 
-As shown above, Shortened URLs appears as is on the Client side, and same in JSON. Which differs from what X/twitter did in the [`extended`](https://developer.x.com/en/docs/twitter-api/v1/data-dictionary/object-model/extended-entities#tweet-photos) entities, which expands Shortened URLs to Full URLs. This makes it more complex when trying to match for domains.
+As shown above, Shortened URLs appears as is on the Client side, and the same thing happens in JSON. This differs from what X/twitter did in the [`extended`](https://developer.x.com/en/docs/twitter-api/v1/data-dictionary/object-model/extended-entities#tweet-photos) entities, which expands Shortened URLs to Full URLs. This makes it more complex when trying to match for domains.
 > ```
 > "content": "<p><a href=\"https://shorturl.at/eDG0o\" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">shorturl.at/eDG0o</span><span class=\"invisible\"></span></a></p>"
 > ```
