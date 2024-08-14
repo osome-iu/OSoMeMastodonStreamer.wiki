@@ -41,7 +41,7 @@ As shown above, shortened URLs appear as is on the client side, and the same thi
 
 ### Long URLs
 
-Long URLs `https://www.example.com/long/folder/path/to/article` get trimmed on the client side into `example.com/long/folder/path/t...` and appear as HTML using `invisible` class to hide away the parts not shown on the client side:
+Long URLs `https://www.example.com/long/folder/path/to/article` get trimmed on the client side into `example.com/long/folder/path/t...` and appear as HTML in JSON using `invisible` class to hide away the parts not shown on the client side:
 > ```
 > <p><a href=\"https://www.example.com/long/folder/path/to/article" target=\"_blank\" rel=\"nofollow noopener noreferrer\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">example.com/long/folder/path/t</span><span class=\"invisible\">o/article</span></a></p>
 > ```
